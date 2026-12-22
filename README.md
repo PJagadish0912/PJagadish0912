@@ -2,8 +2,9 @@
 
 Product manager who builds with AI. I use **Claude Code** to do real PM work, from messy notes to working automations, and I publish what worked and what broke.
 
-<!-- DEMO GIF: add a 10–15 second GIF of a reminder arriving in Telegram here, e.g.
-![Medicine reminder demo](demo.gif) -->
+<img src="demo.gif" alt="A medicine reminder from the demo arriving in Telegram" width="260">
+
+<sub>The medicine reminder demo on Telegram (fake sample prescription).</sub>
 
 ### Projects
 
