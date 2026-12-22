@@ -2,7 +2,7 @@
 
 Product manager who builds with AI. I use **Claude Code** to do real PM work, from messy notes to working automations, and I publish what worked and what broke.
 
-<img src="demo.gif" alt="A medicine reminder from the demo arriving in Telegram" width="260">
+<img src="demo.gif" alt="A medicine reminder from the demo arriving in Telegram, with the medicine names" width="260">
 
 <sub>The medicine reminder demo on Telegram (fake sample prescription).</sub>
 
